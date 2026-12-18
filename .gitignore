@@ -1,0 +1,4 @@
+.venv/
+.idea/
+practice_sql.py
+barbershop.db
